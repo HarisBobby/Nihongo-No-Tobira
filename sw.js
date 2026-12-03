@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-03.83';
-const WHATSNEW='Menu misi kini terasa seperti petualangan game: bilah EXP, label QUEST, stempel CLEAR untuk misi tuntas, dan Misi Besar di setiap checkpoint mingguan.';
+const BUILD='2026-12-03.84';
+const WHATSNEW='Baru: Game dan Cerita sekarang ada di paling atas menu utama sebagai Pintu Seru — tidak perlu menggulir lagi untuk menemukannya.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp'];
 
