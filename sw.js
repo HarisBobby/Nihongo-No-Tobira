@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.123';
-const WHATSNEW='Suara cowok di Choukai sekarang lebih rendah dan dalam, supaya bedanya dengan suara cewek makin jelas — di semua level, termasuk Gabungan.';
+const BUILD='2026-12-05.124';
+const WHATSNEW='Baru di Pintu Seru: Peta Wisata Jepang! Jelajahi peta tempat-tempat terkenal, susun rencana perjalanan, plus info kerja dan upah minimum per prefektur. Tampilannya sudah diselaraskan dengan tema aplikasi.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp'];
 
