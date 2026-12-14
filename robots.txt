@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harisbobby.github.io/Nihongo-No-Tobira/sitemap.xml
