@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.276';
-const WHATSNEW='Kantor Staf Tobira sekarang bisa membuat poster promo dari aset sendiri lengkap dengan tombol Download, dan staf dikunci ke fakta Nihongo No Tobira supaya tidak mengarang.';
+const BUILD='2026-12-05.277';
+const WHATSNEW='Kanji di Pintu Kaigo sekarang bisa diketuk dan terhubung ke pusat kanji: ketuk kanjinya untuk melihat arti, bacaan, petunjuk, dan kosakatanya.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
