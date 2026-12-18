@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.285';
-const WHATSNEW='Kaiwa & Shadowing makin lengkap: tiap kalimat tampil dengan furigana + arti Indonesia (kalau subtitle videonya Jepang), ada pilihan bahasa subtitle, dan daftar kalimatnya sekarang lancar di-scroll sementara videonya nempel di atas. Gelembung chat juga sekarang muncul di semua halaman termasuk di dalam level, level chat bisa kamu pilih sendiri, dan riwayat chat disimpan sehari.';
+const BUILD='2026-12-05.286';
+const WHATSNEW='Obrolan Tobira naik kelas: bisa membalas pesan gaya WhatsApp (geser pesan ke kanan), kalau pesanmu dibalas gelembung chat menampilkan badge ↩ khusus dan berbunyi pop sekali, ada badge bersinar Top 100, hari beruntun, dan pemilik, tombol ganti nama di panel chat, dan ikon pesawat tombol kirim sekarang diam stabil di tengah. Panduan penggunaan juga diperbarui, lengkap dengan jalur belajar buat yang baru mulai dari 0 di N5, arti Indonesia di Kaiwa & Shadowing diperbaiki untuk video bersubtitle otomatis, dan kosakata Pintu Kaigo sekarang punya kartu SRS yang bidangnya bisa dipilih, misalnya penyakit atau alat-alat.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
