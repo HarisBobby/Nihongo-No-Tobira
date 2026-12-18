@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.282';
-const WHATSNEW='Musik latar sekarang langsung bunyi setelah sentuhan pertama di layar, termasuk di versi APK — tidak perlu lagi menekan tombol speaker mati-nyala dulu. Berlaku di launcher, Game, dan Cerita.';
+const BUILD='2026-12-05.283';
+const WHATSNEW='Baru di Pintu Seru: 会話の扉 Kaiwa & Shadowing! Tempel link YouTube atau pilih video/suara dari HP-mu, dengar per kalimat, tirukan keras-keras, lalu rekam suaramu buat dibandingkan. Ada juga contoh dialog kaiwa dengan furigana dan arti Indonesia.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
