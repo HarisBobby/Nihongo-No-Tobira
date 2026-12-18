@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.284';
-const WHATSNEW='Baru: Obrolan Tobira! Gelembung chat kecil di pojok layar (bisa digeser, bisa disembunyikan lewat menu ☰) buat ngobrol tulisan dengan teman-teman yang lagi belajar — kelihatan juga siapa saja yang lagi online. Kaiwa & Shadowing juga makin enak: subtitle video YouTube sekarang kebaca, dan videonya nempel di atas saat kamu scroll daftar kalimatnya.';
+const BUILD='2026-12-05.285';
+const WHATSNEW='Kaiwa & Shadowing makin lengkap: tiap kalimat tampil dengan furigana + arti Indonesia (kalau subtitle videonya Jepang), ada pilihan bahasa subtitle, dan daftar kalimatnya sekarang lancar di-scroll sementara videonya nempel di atas. Gelembung chat juga sekarang muncul di semua halaman termasuk di dalam level, level chat bisa kamu pilih sendiri, dan riwayat chat disimpan sehari.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
