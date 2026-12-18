@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.281';
-const WHATSNEW='Satu kode backup untuk semua level: menu ☰ → Cadangan progres → Buat kode sekarang mencadangkan N5–N1 + Gabungan sekaligus, sekalian bintang XP, streak, dan nickname leaderboard. Tempel kode itu di aplikasi lain (mis. versi Play Store) lalu ketuk Pulihkan, semuanya ikut pindah. Kode backup lama per level tetap bisa dipulihkan.';
+const BUILD='2026-12-05.282';
+const WHATSNEW='Musik latar sekarang langsung bunyi setelah sentuhan pertama di layar, termasuk di versi APK — tidak perlu lagi menekan tombol speaker mati-nyala dulu. Berlaku di launcher, Game, dan Cerita.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
