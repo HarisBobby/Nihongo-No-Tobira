@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.294';
-const WHATSNEW='TOBIRAPIA diperluas ke timur: ada Komplek Tokutei Ginou yang rapi seperti perumahan, gedung 16 bidang Tokutei Ginou berderet di sisi jalan komplek dengan halaman dan pagar, tiap gedung desainnya menyesuaikan bidangnya, dari Rumah Sakit Kaigo, hotel Perhotelan, sampai pelabuhan Perikanan. Masuk Rumah Sakit dan ngobrol dengan Dokter Sato dan Suster Aoi, percakapannya terhubung langsung ke Pintu Kaigo. Gedung bidang lain bisa diketuk untuk penjelasan bidangnya, materi belajarnya menyusul. Hewan peliharaan sekarang tampil padat, tidak transparan seperti hologram lagi. Kedai ramen kembali jadi kedai ramen biasa. Sekalian: Game no Tobira punya papan skor di masing-masing game, kartu Install Aplikasi sembunyi di HP yang sudah terinstall, tombol Materi tengah bawah tidak lagi menonjol, dan Struktur Komponen kanji menampilkan semua komponen lengkap sejajar, misalnya 語 menjadi 言 五 口 dan 雑 menjadi 九 木 隹.';
+const BUILD='2026-12-05.296';
+const WHATSNEW='Kaiwa dan Shadowing: subtitle asli video tetap untuk semua, lengkap dengan pilihan bahasanya. Perbaikan arti dan furigana yang berhenti di awal juga sudah masuk, dilengkapi otomatis sampai kalimat terakhir.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
