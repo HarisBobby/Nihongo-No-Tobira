@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.321';
-const WHATSNEW='Chat online makin seru: sebut teman dengan @nama, reaksi emoji, dan stiker chibi. TOBIRAPIA makin hidup: lagu siang malam khusus kota, misi kota, warga bisa diajak ngobrol, memancing, berkebun, sepeda, dan cerita Lonceng Kota Chapter 1 sampai Chapter 3 Paket untuk Komplek dengan sinematik dan suara lonceng. Cuaca dan festival kota kembali alami seperti dulu, pelangi sesudah hujan tampil lembut di langit. Tampilan kota dirapikan: panel misi ringkas bisa dilipat dan tombol cerita kecil menyatu.';
+const BUILD='2026-12-05.323';
+const WHATSNEW='TOBIRAPIA makin menyatu: musimnya benar sekarang, semi sakura, panas terang, gugur daun momiji, dingin baru salju, hujan datang acak sesekali. Sampah tergeletak beneran di jalan, nenek jalan mengikuti ke rumah sakit, sepeda bisa dikendarai rodanya berputar, paket, rambu, bunga, kebun sayur, dan titik mancing semua aset kota beneran, tidak ada ikon tempelan melayang.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
