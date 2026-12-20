@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.359';
-const WHATSNEW='Detail kanji sekarang punya animasi cara menulis urutan goresan. Pengguna baru selalu mulai Bahasa Indonesia. Di TOBIRAPIA: bar di bawah uang sekarang bar stamina hijau (jalan terus bikin stamina habis dan jalanmu lambat, pulih dengan makan, minum, istirahat, atau onsen; angka HP tetap), pelangi hanya muncul sesaat sesudah hujan lalu memudar, dan harga-harga disesuaikan lagi jadi lebih mahal.';
+const BUILD='2026-12-05.365';
+const WHATSNEW='Di menu Coba tulis sekarang ada nomor urutan goresan, dan garismu dirapikan ke bentuk yang benar setelah diangkat. Animasi cara menulis juga sudah benar untuk semua kanji, sesudah mancing pancingan tidak dibawa terus, tampilan umpan tidak kelap-kelip, avatar kecil di menu Pemain Online, stamina 2x lebih boros, logo love + angka HP tampil penuh.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png'];
 
