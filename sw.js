@@ -1,8 +1,8 @@
 /* 日本語の扉 · Service Worker
    Setiap kali merilis update, ganti nilai BUILD di bawah (mis. '2026-12-05.1').
    Perubahan pada file ini membuat browser mengunduh versi baru aplikasi. */
-const BUILD='2026-12-05.389';
-const WHATSNEW='Di paling bawah halaman utama sekarang ada Tentang & hak cipta serta kontak pembuat (Instagram, Facebook, LINE), sama seperti di menu level — untuk laporan bug dan masukan. Ada juga popup persetujuan tentang & hak cipta yang tampil sekali.';
+const BUILD='2026-12-05.390';
+const WHATSNEW='Di panel obrolan sekarang ada tombol Grup WA dan Saluran WA Nihongo No Tobira — ketuk untuk gabung dan ikuti info terbaru.';
 const CACHE='pbj-'+BUILD;
 const CORE=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','icon-maskable-512.png','favicon-32.png','chibi-sambut.webp','pose-trofi.webp','pose-selamat.webp','pose-semangat.webp','chibi-menangis.webp','chibi-selebrasi.webp','chibi-jempol.webp','chibi-senang-bintang.webp','chibi-ngambek.webp','chibi-tidur.webp','chibi-ketakutan.webp','chibi-cowo.webp','chibi-cewe.webp','logo-utama.png','logo-kaigo.png','logo-panduan.png','favicon.ico','favicon-48.png','musik-carnival.mp3'];
 
